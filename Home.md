@@ -8,6 +8,9 @@ Bu araç, League Of Legends oyununda usta olduğunuz 3 şampiyonu baz alarak siz
 
 Sadece oyun içi isminizi girmeniz yeterlidir. Otomatik olarak profiliniz oluşturulacaktır.
 
+## Kurulum 
+apikey.php dosyasını düzenledikten sonra dosyaları sunucuya yüklemek yeterlidir.
+
 ## Ekran Görüntüleri
 
 ### Sorgulama Sayfası
