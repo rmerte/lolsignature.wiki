@@ -2,8 +2,8 @@
 demo: rme.epizy.com/lolsignature
 
 ## Nedir?
-Bu araç, League Of Legends oyununda usta olduğunuz 3 şampiyonu baz alarak size özel mini profil oluşturur.
-
+Bu araç, League Of Legends oyununda usta olduğunuz 3 şampiyonu baz alarak size özel mini profil oluşturur.<br/>
+Profiliniz Riot API tarafından gönderilen bilgiler ile oluşturulur.
 ## Nasıl Kullanılır?
 
 Sadece oyun içi isminizi girmeniz yeterlidir. Otomatik olarak profiliniz oluşturulacaktır.
